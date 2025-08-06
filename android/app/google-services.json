@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "913883105211",
+    "project_id": "my-routine-3dd71",
+    "storage_bucket": "my-routine-3dd71.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:913883105211:android:d251944a7f788bc62fa69e",
+        "android_client_info": {
+          "package_name": "com.abhi.my_routine"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHMcn2uMUhZnifnJr7wwZWKSoxczXZYPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
